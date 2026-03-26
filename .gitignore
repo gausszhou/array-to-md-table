@@ -6,6 +6,14 @@ yarn-error.log*
 pnpm-debug.log*
 .pnpm-store/
 
+# Lock files
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+bun.lockb
+shrinkwrap.yaml
+npm-shrinkwrap.json
+
 # Build outputs
 dist/
 coverage/
