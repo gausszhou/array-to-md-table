@@ -34,7 +34,7 @@ pnpm run test:watch   # Run tests in watch mode
 pnpm run test:coverage # Run tests with coverage report
 
 # Run single test file
-npx jest src/index.test.ts
+npx jest tests/index.test.ts
 
 # Run specific test by name
 npx jest -t "should convert 2D array to markdown table"
@@ -55,7 +55,8 @@ pnpm run prepublishOnly  # Runs build before publishing
 ```
 array-to-md-table/
 ├── src/
-│   ├── index.ts        # Main implementation
+│   └── index.ts        # Main implementation
+├── tests/
 │   └── index.test.ts   # Tests
 ├── dist/               # Compiled output (generated)
 ├── coverage/           # Test coverage reports (generated)
@@ -63,6 +64,7 @@ array-to-md-table/
 ├── tsconfig.json
 ├── jest.config.js
 ├── vitest.config.ts
+├── AGENTS.md
 └── README.md
 ```
 
@@ -210,7 +212,7 @@ describe('functionName', () => {
 1. **Always run tests** after making changes
 2. **Check TypeScript compilation** with `pnpm run lint`
 3. **Follow existing patterns** in `src/index.ts`
-4. **Add tests** for new functionality in `src/index.test.ts`
+4. **Add tests** for new functionality in `tests/index.test.ts`
 5. **Use async/await** pattern for consistency
 6. **Return empty strings** for invalid inputs rather than throwing
 7. **Default parameters** should match existing conventions
